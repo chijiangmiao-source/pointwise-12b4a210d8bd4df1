@@ -15,3 +15,6 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# 本地基准生成的库数据 (可由 tests/benchmark.py 重建)
+bench/
